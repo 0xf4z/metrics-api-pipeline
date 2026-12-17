@@ -21,7 +21,7 @@ jobs:
           docker build -t 0xf4z/metrics-api:${{ $SHORT_SHA }} .
       - name: Login to dockerhub
         run: |
-          echo "${{ secrets.DOCKERHUB_TOKEN }}" | docker login -u ${{ secrets.DOCKERHUB_USERNAME }}
+          echo "${{ secrets.DOCKERHUB_TOKEN }}" | docker login -u ${{ secrets.DOCKERHUB_USERNAME }} --password-stdin
       - name: Push image to dockerhub
         run: |
           docker push -t 0xf4z/metrics-api:${{ $SHORT_SHA }}
