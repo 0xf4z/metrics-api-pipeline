@@ -13,7 +13,7 @@ provider "minikube" {
 
 resource "minikube_cluster" "minikube_docker" {
   driver = "docker"
-  cluster_name = "python-backend"
+  cluster_name = "metrics-api"
   addons = [
     "default-storageclass",
     "storage-provisioner"
