@@ -1,0 +1,15 @@
+image:
+  repository: 0xf4z/metrics-api
+  tag: latest
+  pullPolicy: ifNotPresent
+services:
+  type: ClusterIP
+  port: 8080
+ingress:
+  enabled: false
+serviceAccount:
+  enabled: false
+autoscaling:
+  enabled: false
+
+

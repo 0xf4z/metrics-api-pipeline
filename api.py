@@ -5,6 +5,10 @@ app = FastAPI(title="health check api")
 
 @app.get("/")
 def health():
+    return {"name": "health check api"}
+
+@app.get("/health")
+def health():
     return {"health": "api is healthy"}
 
 @app.get("/metrics")
