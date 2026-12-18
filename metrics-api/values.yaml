@@ -1,7 +1,12 @@
 image:
   repository: 0xf4z/metrics-api
+<<<<<<< Updated upstream
   tag: c84d5f5
   pullPolicy: ifNotPresent
+=======
+  tag: ac29a21
+  pullPolicy: IfNotPresent
+>>>>>>> Stashed changes
 service:
   type: ClusterIP
   port: 8080
