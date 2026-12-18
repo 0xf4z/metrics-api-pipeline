@@ -2,7 +2,7 @@ image:
   repository: 0xf4z/metrics-api
   tag: ac29a21
   pullPolicy: ifNotPresent
-services:
+service:
   type: ClusterIP
   port: 8080
 ingress:
@@ -11,5 +11,7 @@ serviceAccount:
   enabled: false
 autoscaling:
   enabled: false
+httpRoute:
+  enabled: false
 
-
+replicaCount: 1
