@@ -1,10 +1,10 @@
 image:
   repository: 0xf4z/metrics-api
 <<<<<<< Updated upstream
-  tag: c84d5f5
+  tag: 742bbba
   pullPolicy: ifNotPresent
 =======
-  tag: ac29a21
+  tag: 742bbba
   pullPolicy: IfNotPresent
 >>>>>>> Stashed changes
 service:
