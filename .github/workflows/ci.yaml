@@ -31,7 +31,7 @@ jobs:
           git config --local user.name "${{ secrets.USERNAME }}"
       - name: Update Helm Chart with new tag
         run: |
-          sed -i "s/tag:.*/tag: ${{ env.SHORT_SHA }}/" ./metrics-api/values.yaml
+          sed -i "s/tag:.*/tag: \"${{ env.SHORT_SHA }}\"/" ./metrics-api/values.yaml
           git add ./metrics-api/values.yaml
           git commit -m "Updated image tag to ${{ env.SHORT_SHA }}"
           git push
