@@ -1,6 +1,6 @@
 image:
   repository: 0xf4z/metrics-api
-  tag: 6cdb573
+  tag: 9bb8017
   pullPolicy: IfNotPresent
 service:
   type: ClusterIP
