@@ -1,17 +1,16 @@
 resource "helm_release" "argocd" {
 	name = "argocd"
-	chart = "argo-cd"
-	repository = "https://argoproj.github.io/argo-helm"
+  chart = "${path.module}/argo-cd-10.20.12.tgz"
 	namespace = "argocd"
 	create_namespace = true
+  depends_on = [minikube_cluster.minikube_docker]
 
 	
 	values = [
-		<<EOF
-		server:
-		  service:
-		     type: ClusterIP
-		EOF
-		
+   <<EOF
+   server:
+     service:
+       type: ClusterIP
+   EOF
 	]
 }
