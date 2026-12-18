@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 import psutil
 
+# just new commit to check the Gitops,Helm,IaC flow
 app = FastAPI(title="health check api")
 
 @app.get("/")
